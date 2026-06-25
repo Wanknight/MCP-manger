@@ -1,0 +1,12 @@
+{
+  "name": "mcp-desktop-manager",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/start-server.js",
+    "test": "node --test tests\\core\\*.test.js tests\\renderer\\*.test.js tests\\server\\*.test.js",
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "preview": "electron-vite preview"
+  }
+}
